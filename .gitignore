@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.local
+.vite
+
+# Never commit raw data — encrypted .enc.json files in src/data are the source of truth for the bundle.
+data/*.raw.json

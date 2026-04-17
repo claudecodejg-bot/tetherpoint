@@ -1,0 +1,59 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/plus-jakarta-sans/800.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    color: #14251A;
+    background-color: #F2EADA;
+  }
+  h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', Inter, sans-serif; letter-spacing: -0.01em; }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-white/70 bg-white/80 backdrop-blur shadow-card;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-forest-100 bg-forest-50 px-2.5 py-0.5 text-xs font-medium text-forest-600;
+  }
+  .chip-camel {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-camel-100 bg-camel-50 px-2.5 py-0.5 text-xs font-medium text-camel-700;
+  }
+  .chip-neutral {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-2.5 py-0.5 text-xs font-medium text-muted;
+  }
+  .stat-number {
+    @apply font-display text-3xl font-bold tracking-tight text-ink;
+  }
+  .link-forest {
+    @apply text-forest-600 underline-offset-4 hover:text-forest-700 hover:underline;
+  }
+}
+
+/* Soft grid background helper */
+.bg-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(20, 37, 26, 0.10) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Shimmer gradient for the hero */
+.hero-shimmer {
+  background-size: 200% 200%;
+  animation: shimmer 18s ease-in-out infinite alternate;
+}
+@keyframes shimmer {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 100%; }
+}

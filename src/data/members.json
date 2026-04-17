@@ -1,0 +1,9 @@
+{
+  "members": [
+    { "name": "Priya Desai", "role": "Founding Partner", "focus": "Hard tech, climate", "initials": "PD", "color": "#2E6547" },
+    { "name": "Marcus Oyelowo", "role": "Partner", "focus": "Vertical SaaS", "initials": "MO", "color": "#C69645" },
+    { "name": "Sam Reyes", "role": "Partner", "focus": "Consumer, FinTech", "initials": "SR", "color": "#8F3B32" },
+    { "name": "Alex Kwan", "role": "Partner", "focus": "AI infrastructure", "initials": "AK", "color": "#6E7A3C" },
+    { "name": "Jordan Bell", "role": "Operating Partner", "focus": "GTM, hiring", "initials": "JB", "color": "#A87A30" }
+  ]
+}
