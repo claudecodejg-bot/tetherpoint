@@ -114,9 +114,10 @@ export default function Dashboard() {
         />
         <StatCard
           label="Open ideas"
-          value={`${ideas.ideas.length}`}
-          hint="in pipeline"
+          value={`${ideas.ideas.filter((i) => i.status === 'open').length}`}
+          hint="in pipeline · click to filter"
           icon={<span className="font-display font-bold">★</span>}
+          to="/ideas?status=open"
         />
       </section>
 

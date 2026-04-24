@@ -1,5 +1,6 @@
 import clsx from 'clsx';
 import type { ReactNode } from 'react';
+import { Link } from 'react-router-dom';
 
 interface Props {
   label: string;
@@ -8,11 +9,12 @@ interface Props {
   deltaTone?: 'up' | 'down' | 'neutral';
   icon?: ReactNode;
   hint?: string;
+  to?: string;
 }
 
-export default function StatCard({ label, value, delta, deltaTone = 'neutral', icon, hint }: Props) {
-  return (
-    <div className="card p-5">
+export default function StatCard({ label, value, delta, deltaTone = 'neutral', icon, hint, to }: Props) {
+  const body = (
+    <>
       <div className="flex items-start justify-between">
         <span className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">
           {label}
@@ -39,6 +41,19 @@ export default function StatCard({ label, value, delta, deltaTone = 'neutral', i
         )}
         {hint && <span className="text-xs text-muted">{hint}</span>}
       </div>
-    </div>
+    </>
   );
+
+  if (to) {
+    return (
+      <Link
+        to={to}
+        className="card block p-5 text-left transition hover:-translate-y-0.5 hover:border-forest-300 hover:shadow-lg focus:outline-none focus-visible:ring-4 focus-visible:ring-forest-100"
+      >
+        {body}
+      </Link>
+    );
+  }
+
+  return <div className="card p-5">{body}</div>;
 }
